@@ -1,3 +1,34 @@
+<div align="center">
+  <img src="./docs/assets/showcase/promo-marquee-1400x560.png" alt="PromptQueue — One queue for your AI chats" width="100%" />
+  <br />
+  <br />
+  <img src="https://img.shields.io/badge/Chrome_%2F_Edge-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-Shadow_DOM-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Privacy-Zero_API_Key_%26_Local_Only-1a7f37?style=flat-square" alt="Zero API Key" />
+  <br />
+  <sub>
+    <a href="#english">English</a> ·
+    <a href="#中文">中文文档</a> ·
+    <a href="./PRIVACY.md">Privacy Policy</a>
+  </sub>
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/assets/showcase/01-queue-prompts-1280x800.png" alt="Queue prompts and stay in flow" width="100%" /><br />
+      <sub><b>Queue &amp; Steer</b> — Queue prompts across ChatGPT, Gemini &amp; Claude</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/assets/showcase/04-control-every-run-1280x800.png" alt="Tune every run and keep control" width="100%" /><br />
+      <sub><b>Local Settings</b> — Timing, model preferences &amp; workflow control</sub>
+    </td>
+  </tr>
+</table>
+
 # PromptQueue: Chat Workflow Queue
 
 PromptQueue：AI 对话工作流队列
